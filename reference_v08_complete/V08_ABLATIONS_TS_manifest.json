@@ -1,0 +1,332 @@
+{
+  "version": "V0.8 gate ablations and statistical inference",
+  "status": "completed",
+  "jobs": 5,
+  "threads_per_job": 4,
+  "seeds": [
+    42,
+    123,
+    321,
+    777,
+    999
+  ],
+  "child_args": [
+    "--data",
+    "data/lorawan_dataset_antwerp.csv",
+    "--stage",
+    "all",
+    "--protocols",
+    "temporal",
+    "spatial",
+    "--epochs",
+    "30",
+    "--rl-epochs",
+    "12",
+    "--bootstrap",
+    "1000",
+    "--budgets",
+    "1",
+    "2",
+    "3",
+    "6",
+    "--byte-cap",
+    "48",
+    "--focus",
+    "--ablations",
+    "--faults",
+    "nominal",
+    "group_outage",
+    "drop50",
+    "compound",
+    "--save-predictions",
+    "--prediction-compact"
+  ],
+  "data_sha256": "d0acaa34ba7de0db4aceed9f511b2b73786065aeaafcebb0bc05b620c6e6947a",
+  "child_manifests": [
+    {
+      "version": "V0.8 gate ablations and statistical inference",
+      "status": "completed",
+      "args": {
+        "data": "data/lorawan_dataset_antwerp.csv",
+        "splits": "reference_splits",
+        "output": "results/V08_ABLATIONS_TS/subruns/seed_42",
+        "protocols": [
+          "temporal",
+          "spatial"
+        ],
+        "seeds": [
+          42
+        ],
+        "epochs": 30,
+        "rl_epochs": 12,
+        "workers": 4,
+        "bootstrap": 1000,
+        "budgets": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "faults": [
+          "nominal",
+          "group_outage",
+          "drop50",
+          "compound"
+        ],
+        "fault_seed": 20261228,
+        "stop_m": 1000,
+        "agents": 4,
+        "lambda_m_per_byte": 5,
+        "error_ref_m": 1000,
+        "alpha": 0.15,
+        "gamma": 1,
+        "eps_start": 0.9,
+        "eps_end": 0.1,
+        "batch": 512,
+        "train_limit": 0,
+        "byte_cap": 48,
+        "stage": "all",
+        "fixed_length": false,
+        "save_predictions": true,
+        "prediction_compact": true,
+        "focus": true,
+        "ablations": true
+      },
+      "data_sha256": "d0acaa34ba7de0db4aceed9f511b2b73786065aeaafcebb0bc05b620c6e6947a",
+      "python": "3.14.4",
+      "sklearn": "1.10.0",
+      "numpy": "2.6.0",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "execution": "CPU, <=4 BLAS threads; sequential seed loops"
+    },
+    {
+      "version": "V0.8 gate ablations and statistical inference",
+      "status": "completed",
+      "args": {
+        "data": "data/lorawan_dataset_antwerp.csv",
+        "splits": "reference_splits",
+        "output": "results/V08_ABLATIONS_TS/subruns/seed_123",
+        "protocols": [
+          "temporal",
+          "spatial"
+        ],
+        "seeds": [
+          123
+        ],
+        "epochs": 30,
+        "rl_epochs": 12,
+        "workers": 4,
+        "bootstrap": 1000,
+        "budgets": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "faults": [
+          "nominal",
+          "group_outage",
+          "drop50",
+          "compound"
+        ],
+        "fault_seed": 20261228,
+        "stop_m": 1000,
+        "agents": 4,
+        "lambda_m_per_byte": 5,
+        "error_ref_m": 1000,
+        "alpha": 0.15,
+        "gamma": 1,
+        "eps_start": 0.9,
+        "eps_end": 0.1,
+        "batch": 512,
+        "train_limit": 0,
+        "byte_cap": 48,
+        "stage": "all",
+        "fixed_length": false,
+        "save_predictions": true,
+        "prediction_compact": true,
+        "focus": true,
+        "ablations": true
+      },
+      "data_sha256": "d0acaa34ba7de0db4aceed9f511b2b73786065aeaafcebb0bc05b620c6e6947a",
+      "python": "3.14.4",
+      "sklearn": "1.10.0",
+      "numpy": "2.6.0",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "execution": "CPU, <=4 BLAS threads; sequential seed loops"
+    },
+    {
+      "version": "V0.8 gate ablations and statistical inference",
+      "status": "completed",
+      "args": {
+        "data": "data/lorawan_dataset_antwerp.csv",
+        "splits": "reference_splits",
+        "output": "results/V08_ABLATIONS_TS/subruns/seed_321",
+        "protocols": [
+          "temporal",
+          "spatial"
+        ],
+        "seeds": [
+          321
+        ],
+        "epochs": 30,
+        "rl_epochs": 12,
+        "workers": 4,
+        "bootstrap": 1000,
+        "budgets": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "faults": [
+          "nominal",
+          "group_outage",
+          "drop50",
+          "compound"
+        ],
+        "fault_seed": 20261228,
+        "stop_m": 1000,
+        "agents": 4,
+        "lambda_m_per_byte": 5,
+        "error_ref_m": 1000,
+        "alpha": 0.15,
+        "gamma": 1,
+        "eps_start": 0.9,
+        "eps_end": 0.1,
+        "batch": 512,
+        "train_limit": 0,
+        "byte_cap": 48,
+        "stage": "all",
+        "fixed_length": false,
+        "save_predictions": true,
+        "prediction_compact": true,
+        "focus": true,
+        "ablations": true
+      },
+      "data_sha256": "d0acaa34ba7de0db4aceed9f511b2b73786065aeaafcebb0bc05b620c6e6947a",
+      "python": "3.14.4",
+      "sklearn": "1.10.0",
+      "numpy": "2.6.0",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "execution": "CPU, <=4 BLAS threads; sequential seed loops"
+    },
+    {
+      "version": "V0.8 gate ablations and statistical inference",
+      "status": "completed",
+      "args": {
+        "data": "data/lorawan_dataset_antwerp.csv",
+        "splits": "reference_splits",
+        "output": "results/V08_ABLATIONS_TS/subruns/seed_777",
+        "protocols": [
+          "temporal",
+          "spatial"
+        ],
+        "seeds": [
+          777
+        ],
+        "epochs": 30,
+        "rl_epochs": 12,
+        "workers": 4,
+        "bootstrap": 1000,
+        "budgets": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "faults": [
+          "nominal",
+          "group_outage",
+          "drop50",
+          "compound"
+        ],
+        "fault_seed": 20261228,
+        "stop_m": 1000,
+        "agents": 4,
+        "lambda_m_per_byte": 5,
+        "error_ref_m": 1000,
+        "alpha": 0.15,
+        "gamma": 1,
+        "eps_start": 0.9,
+        "eps_end": 0.1,
+        "batch": 512,
+        "train_limit": 0,
+        "byte_cap": 48,
+        "stage": "all",
+        "fixed_length": false,
+        "save_predictions": true,
+        "prediction_compact": true,
+        "focus": true,
+        "ablations": true
+      },
+      "data_sha256": "d0acaa34ba7de0db4aceed9f511b2b73786065aeaafcebb0bc05b620c6e6947a",
+      "python": "3.14.4",
+      "sklearn": "1.10.0",
+      "numpy": "2.6.0",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "execution": "CPU, <=4 BLAS threads; sequential seed loops"
+    },
+    {
+      "version": "V0.8 gate ablations and statistical inference",
+      "status": "completed",
+      "args": {
+        "data": "data/lorawan_dataset_antwerp.csv",
+        "splits": "reference_splits",
+        "output": "results/V08_ABLATIONS_TS/subruns/seed_999",
+        "protocols": [
+          "temporal",
+          "spatial"
+        ],
+        "seeds": [
+          999
+        ],
+        "epochs": 30,
+        "rl_epochs": 12,
+        "workers": 4,
+        "bootstrap": 1000,
+        "budgets": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "faults": [
+          "nominal",
+          "group_outage",
+          "drop50",
+          "compound"
+        ],
+        "fault_seed": 20261228,
+        "stop_m": 1000,
+        "agents": 4,
+        "lambda_m_per_byte": 5,
+        "error_ref_m": 1000,
+        "alpha": 0.15,
+        "gamma": 1,
+        "eps_start": 0.9,
+        "eps_end": 0.1,
+        "batch": 512,
+        "train_limit": 0,
+        "byte_cap": 48,
+        "stage": "all",
+        "fixed_length": false,
+        "save_predictions": true,
+        "prediction_compact": true,
+        "focus": true,
+        "ablations": true
+      },
+      "data_sha256": "d0acaa34ba7de0db4aceed9f511b2b73786065aeaafcebb0bc05b620c6e6947a",
+      "python": "3.14.4",
+      "sklearn": "1.10.0",
+      "numpy": "2.6.0",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "execution": "CPU, <=4 BLAS threads; sequential seed loops"
+    }
+  ]
+}

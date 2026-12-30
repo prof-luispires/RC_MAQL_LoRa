@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the associated manuscript."
+title: "RC-MAQL-LoRa: Resilient Cooperative Multi-Agent Q-Learning for Adaptive Gateway Selection and Fingerprint Localization in LoRaWAN Networks"
+type: software
+authors:
+  - family-names: Pires
+    given-names: Luis Miguel
+  - family-names: Fialho
+    given-names: Vitor
+repository-code: "https://github.com/prof-luispires/RC_MAQL_LoRa"
+keywords:
+  - LoRaWAN
+  - cooperative multi-agent reinforcement learning
+  - value decomposition
+  - fingerprint localization
+  - selective acquisition
+version: "1.0"

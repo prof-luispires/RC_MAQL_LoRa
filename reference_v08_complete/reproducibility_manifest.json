@@ -1,0 +1,43 @@
+{
+  "version": "V0.9",
+  "data": {
+    "name": "lorawan_dataset_antwerp.csv",
+    "sha256": "d0acaa34ba7de0db4aceed9f511b2b73786065aeaafcebb0bc05b620c6e6947a",
+    "md5": "9b00daf8ccc9cdd0a89ff101d7a3cb34",
+    "zenodo_record": "10.5281/zenodo.1193563"
+  },
+  "campaigns": {
+    "V08_ABLATIONS_FIXED.zip": {
+      "bytes": 94722147,
+      "sha256": "5b98ad8680768e07b55d62adb3ddd31981a15f288e2abb4e5bb992c2f71f8b81",
+      "metric_rows": 880
+    },
+    "V08_ABLATIONS_GEO.zip": {
+      "bytes": 228969156,
+      "sha256": "f414dd24768fde0b1a228dd53148a724e4f481232085bf441fe583f72d83d37c",
+      "metric_rows": 1760
+    },
+    "V08_ABLATIONS_TS.zip": {
+      "bytes": 183961782,
+      "sha256": "c8aed9d8a92fa7ce5589d0e1b4dc8d02963a68207a5f9b43ee142a5e8c2df129",
+      "metric_rows": 1760
+    }
+  },
+  "paired_contrasts": 640,
+  "families": {
+    "ablation_adaptive": 352,
+    "adaptive": 96,
+    "ablation_fixed": 88,
+    "structural_adaptive": 64,
+    "structural_fixed": 16,
+    "fixed_stress": 12,
+    "fixed_nominal": 12
+  },
+  "shared_V07_V08_metric_rows": 2900,
+  "shared_error_and_bytes_identical": true,
+  "bootstrap_block_draws": 10000,
+  "sign_flip_monte_carlo_draws": 50000,
+  "exact_sign_flip_up_to_blocks": 16,
+  "seed_aggregation": "mean per record before paired block inference",
+  "external_city_validation": false
+}
